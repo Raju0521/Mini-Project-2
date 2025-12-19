@@ -1,0 +1,8 @@
+OrderID,Date,Category,Product,Sales
+1,2024-01-01,Electronics,Mobile,15000
+2,2024-01-02,Electronics,Laptop,55000
+3,2024-01-03,Furniture,Chair,3000
+4,2024-01-04,Furniture,Table,0
+5,2024-01-05,Clothing,Shirt,1200
+6,2024-01-06,Clothing,Jeans,2500
+7,2024-01-07,Electronics,Headset,2000
